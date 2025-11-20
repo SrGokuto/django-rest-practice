@@ -1,0 +1,13 @@
+en la carpeta config crear una carpeta lalmada "settings"
+en el interior de dicha carpeta, mover settings.py, crear dev.py y prod.py
+
+añadir a dev.py:
+from .base import *
+
+
+DEBUG = True
+ALLOWED_HOSTS = ['localhost', '127.0.0.1']
+
+
+añadir a base.py
+from dotenv import load_dotenv
